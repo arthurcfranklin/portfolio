@@ -59,10 +59,7 @@ function ProjectsPage() {
           <div className="mx-auto w-full max-w-7xl px-5 pb-12 pt-24 sm:px-8 sm:pb-14 sm:pt-28 lg:px-12 lg:pb-16 lg:pt-28">
             <Reveal>
               <div className="flex items-center gap-3 text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
-                <span
-                  aria-hidden="true"
-                  className="size-1.5 rounded-full bg-violet-500"
-                />
+                <span aria-hidden="true" className="size-1.5 rounded-full bg-violet-500" />
                 <span>Projetos</span>
               </div>
             </Reveal>
@@ -70,13 +67,12 @@ function ProjectsPage() {
             <Reveal delay={0.06}>
               <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-center lg:gap-20">
                 <h1 className="max-w-4xl text-5xl font-bold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
-                  Ideias transformadas em{" "}
-                  <span className="text-violet-gradient">sistemas.</span>
+                  Ideias transformadas em <span className="text-violet-gradient">sistemas.</span>
                 </h1>
 
                 <p className="max-w-xl text-base leading-8 text-muted-foreground lg:pb-1">
-                  Uma seleção de projetos desenvolvidos para explorar software,
-                  infraestrutura, automação e soluções para problemas reais.
+                  Uma seleção de projetos desenvolvidos para explorar software, infraestrutura,
+                  automação e soluções para problemas reais.
                 </p>
               </div>
             </Reveal>
@@ -91,13 +87,13 @@ function ProjectsPage() {
 
                 return (
                   <ProjectCase
-                      key={project.id}
-                      id={project.id}
-                      name={content.name}
-                      description={content.description}
-                      label={project.label}
-                      tech={project.tech}
-                      href={project.href}
+                    key={project.id}
+                    id={project.id}
+                    name={content.name}
+                    description={content.description}
+                    label={project.label}
+                    tech={project.tech}
+                    href={project.href}
                   />
                 );
               })}
@@ -120,30 +116,18 @@ type ProjectCaseProps = {
   href: string;
 };
 
-function ProjectCase({
-  id,
-  name,
-  description,
-  label,
-  tech,
-  href,
-}: ProjectCaseProps) {
+function ProjectCase({ id, name, description, label, tech, href }: ProjectCaseProps) {
   return (
     <article className="overflow-hidden rounded-2xl border border-border bg-foreground/[0.015]">
       <div className="grid min-h-[340px] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
         <div className="flex flex-col justify-between p-7 sm:p-9 lg:p-10">
           <div>
             <div className="flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
-              <span
-                aria-hidden="true"
-                className="size-1.5 rounded-full bg-violet-500"
-              />
+              <span aria-hidden="true" className="size-1.5 rounded-full bg-violet-500" />
               <span>{label}</span>
             </div>
 
-            <h2 className="mt-7 text-4xl font-semibold tracking-[-0.045em] sm:text-5xl">
-              {name}
-            </h2>
+            <h2 className="mt-7 text-4xl font-semibold tracking-[-0.045em] sm:text-5xl">{name}</h2>
 
             <p className="mt-5 max-w-xl text-sm leading-7 text-muted-foreground sm:text-base sm:leading-8">
               {description}
@@ -172,10 +156,10 @@ function ProjectCase({
           </a>
         </div>
 
-      <div
-        aria-hidden="true"
-        className="relative hidden min-h-[340px] overflow-hidden border-l border-border bg-foreground/[0.012] lg:block"
-      />
+        <div
+          aria-hidden="true"
+          className="relative hidden min-h-[340px] overflow-hidden border-l border-border bg-foreground/[0.012] lg:block"
+        />
       </div>
     </article>
   );
@@ -244,15 +228,11 @@ function TicketRow({ width, accent = false }: TicketRowProps) {
     <div className="flex items-center justify-between rounded-lg border border-border/80 px-3 py-3">
       <div className="flex items-center gap-3">
         <span
-          className={`size-1.5 rounded-full ${
-            accent ? "bg-violet-500" : "bg-foreground/15"
-          }`}
+          className={`size-1.5 rounded-full ${accent ? "bg-violet-500" : "bg-foreground/15"}`}
         />
 
         <div>
-          <span
-            className={`block h-1.5 rounded-full bg-foreground/20 ${width}`}
-          />
+          <span className={`block h-1.5 rounded-full bg-foreground/20 ${width}`} />
           <span className="mt-2 block h-1.5 w-16 rounded-full bg-foreground/10" />
         </div>
       </div>

@@ -1,10 +1,4 @@
-import {
-  ArrowLeft,
-  ArrowUpRight,
-  House,
-  RotateCw,
-  type LucideIcon,
-} from "lucide-react";
+import { ArrowLeft, ArrowUpRight, House, RotateCw, type LucideIcon } from "lucide-react";
 
 interface SystemPageAction {
   label: string;
@@ -20,32 +14,18 @@ interface SystemPageProps {
   statusLabel: string;
   title: string;
   description: string;
-  variant:
-    | "auth"
-    | "forbidden"
-    | "not-found"
-    | "server"
-    | "maintenance";
+  variant: "auth" | "forbidden" | "not-found" | "server" | "maintenance";
   icon: LucideIcon;
   primaryAction?: SystemPageAction;
   secondaryAction?: SystemPageAction;
 }
 
-function ActionContent({
-  label,
-  icon: Icon,
-}: Pick<SystemPageAction, "label" | "icon">) {
+function ActionContent({ label, icon: Icon }: Pick<SystemPageAction, "label" | "icon">) {
   return (
     <>
       <span>{label}</span>
 
-      {Icon ? (
-        <Icon
-          aria-hidden="true"
-          className="size-4 shrink-0"
-          strokeWidth={1.7}
-        />
-      ) : null}
+      {Icon ? <Icon aria-hidden="true" className="size-4 shrink-0" strokeWidth={1.7} /> : null}
     </>
   );
 }
@@ -79,11 +59,7 @@ function SystemAction({
   }
 
   return (
-    <button
-      type="button"
-      onClick={action.onClick}
-      className={className}
-    >
+    <button type="button" onClick={action.onClick} className={className}>
       <ActionContent label={action.label} icon={action.icon} />
     </button>
   );
@@ -127,8 +103,7 @@ export function SystemPage({
         }
       : undefined);
 
-  const resolvedDisplayCode =
-    displayCode ?? (isMaintenance ? "Manutenção" : code);
+  const resolvedDisplayCode = displayCode ?? (isMaintenance ? "Manutenção" : code);
 
   return (
     <main className="bg-page relative isolate flex min-h-screen overflow-hidden text-foreground">
@@ -148,10 +123,7 @@ export function SystemPage({
 
       <div className="relative mx-auto flex min-h-screen w-full max-w-[1440px] flex-col px-5 py-6 sm:px-8 lg:px-12">
         <header className="flex items-center justify-between">
-          <a
-            href="/"
-            className="text-sm font-semibold tracking-[-0.02em] text-foreground"
-          >
+          <a href="/" className="text-sm font-semibold tracking-[-0.02em] text-foreground">
             Arthur Franklin
           </a>
 
@@ -162,22 +134,22 @@ export function SystemPage({
 
         <div className="flex flex-1 items-center justify-center py-16">
           <section className="relative mx-auto flex w-full max-w-4xl flex-col items-center text-center">
-  <div className="flex size-12 items-center justify-center rounded-xl border border-border bg-surface-elevated shadow-sm">
-    <Icon
-      aria-hidden="true"
-      className="size-5 text-muted-foreground"
-      strokeWidth={1.55}
-    />
-  </div>
+            <div className="flex size-12 items-center justify-center rounded-xl border border-border bg-surface-elevated shadow-sm">
+              <Icon
+                aria-hidden="true"
+                className="size-5 text-muted-foreground"
+                strokeWidth={1.55}
+              />
+            </div>
 
-  <p className="mt-7 text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground">
-    {eyebrow}
-  </p>
+            <p className="mt-7 text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground">
+              {eyebrow}
+            </p>
 
-  <div className="relative mt-5 flex h-[10rem] w-full items-center justify-center sm:h-[11rem] lg:h-[12rem]">
-    <p
-    aria-hidden="true"
-    className="
+            <div className="relative mt-5 flex h-[10rem] w-full items-center justify-center sm:h-[11rem] lg:h-[12rem]">
+              <p
+                aria-hidden="true"
+                className="
         pointer-events-none absolute left-1/2 top-1/2
         -translate-x-1/2 -translate-y-1/2
         select-none whitespace-nowrap
@@ -186,38 +158,31 @@ export function SystemPage({
         tracking-[-0.085em]
         text-foreground/[0.10]
     "
-    >
-    {resolvedDisplayCode}
-    </p>
+              >
+                {resolvedDisplayCode}
+              </p>
 
-    <h1 className="relative z-10 mx-auto max-w-3xl whitespace-pre-line text-4xl font-semibold tracking-[-0.045em] text-foreground sm:text-5xl lg:text-6xl lg:leading-[1.02]">
-      {title}
-    </h1>
-  </div>
+              <h1 className="relative z-10 mx-auto max-w-3xl whitespace-pre-line text-4xl font-semibold tracking-[-0.045em] text-foreground sm:text-5xl lg:text-6xl lg:leading-[1.02]">
+                {title}
+              </h1>
+            </div>
 
-  <p className="mx-auto mt-2 max-w-2xl text-base leading-7 text-muted-foreground sm:text-[1.05rem]">
-    {description}
-  </p>
+            <p className="mx-auto mt-2 max-w-2xl text-base leading-7 text-muted-foreground sm:text-[1.05rem]">
+              {description}
+            </p>
 
-  <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-    <SystemAction
-      action={resolvedPrimaryAction}
-      variant="primary"
-    />
+            <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <SystemAction action={resolvedPrimaryAction} variant="primary" />
 
-    {resolvedSecondaryAction ? (
-      <SystemAction
-        action={resolvedSecondaryAction}
-        variant="secondary"
-      />
-    ) : null}
-  </div>
+              {resolvedSecondaryAction ? (
+                <SystemAction action={resolvedSecondaryAction} variant="secondary" />
+              ) : null}
+            </div>
 
-  <div className="mt-14 w-full max-w-xl border-t border-border-subtle pt-6">
-    <p className="text-xs leading-5 text-muted-foreground/55">
-    </p>
-  </div>
-</section>
+            <div className="mt-14 w-full max-w-xl border-t border-border-subtle pt-6">
+              <p className="text-xs leading-5 text-muted-foreground/55"></p>
+            </div>
+          </section>
         </div>
 
         <footer className="flex items-center justify-between border-t border-border-subtle pt-5 text-[11px] text-muted-foreground/45">

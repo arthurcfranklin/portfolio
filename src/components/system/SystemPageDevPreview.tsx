@@ -1,21 +1,9 @@
 import { useEffect, useState, type ReactNode } from "react";
 
 import { SystemPage } from "@/components/system/SystemPage";
-import {
-  systemPages,
-  type SystemPageId,
-} from "@/data/system-pages";
+import { systemPages, type SystemPageId } from "@/data/system-pages";
 
-const pageIds: SystemPageId[] = [
-  "401",
-  "403",
-  "404",
-  "500",
-  "502",
-  "503",
-  "504",
-  "maintenance",
-];
+const pageIds: SystemPageId[] = ["401", "403", "404", "500", "502", "503", "504", "maintenance"];
 
 interface SystemPageDevPreviewProps {
   children: ReactNode;
@@ -25,9 +13,7 @@ function isSystemPageId(value: string | null): value is SystemPageId {
   return value !== null && pageIds.includes(value as SystemPageId);
 }
 
-export function SystemPageDevPreview({
-  children,
-}: SystemPageDevPreviewProps) {
+export function SystemPageDevPreview({ children }: SystemPageDevPreviewProps) {
   const [pageId, setPageId] = useState<SystemPageId | null>(null);
   const [isReady, setIsReady] = useState(false);
 

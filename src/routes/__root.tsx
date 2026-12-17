@@ -208,11 +208,7 @@ function RootComponent() {
 
   return (
     <PreferencesProvider>
-      {import.meta.env.DEV ? (
-        <SystemPageDevPreview>{content}</SystemPageDevPreview>
-      ) : (
-        content
-      )}
+      {import.meta.env.DEV ? <SystemPageDevPreview>{content}</SystemPageDevPreview> : content}
     </PreferencesProvider>
   );
 }

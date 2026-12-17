@@ -11,10 +11,7 @@ interface LegalTableOfContentsProps {
   label: string;
 }
 
-export function LegalTableOfContents({
-  items,
-  label,
-}: LegalTableOfContentsProps) {
+export function LegalTableOfContents({ items, label }: LegalTableOfContentsProps) {
   const [activeId, setActiveId] = useState<string | null>(null);
 
   useEffect(() => {
@@ -69,17 +66,13 @@ export function LegalTableOfContents({
                 href={`#${item.id}`}
                 aria-current={isActive ? "location" : undefined}
                 className={`group grid grid-cols-[2rem_minmax(0,1fr)] gap-2 text-sm leading-5 transition-colors hover:text-foreground ${
-                  isActive
-                    ? "font-semibold text-foreground"
-                    : "font-normal text-muted-foreground"
+                  isActive ? "font-semibold text-foreground" : "font-normal text-muted-foreground"
                 }`}
               >
                 <span
                   aria-hidden="true"
                   className={`text-xs tabular-nums transition-colors ${
-                    isActive
-                      ? "text-foreground/70"
-                      : "text-muted-foreground/70"
+                    isActive ? "text-foreground/70" : "text-muted-foreground/70"
                   }`}
                 >
                   {item.number}

@@ -21,10 +21,7 @@ export function ProjectCard({
   actionLabel,
 }: ProjectCardProps) {
   return (
-    <a
-      href={url}
-      className="card-pro card-pro-hover group flex cursor-pointer flex-col p-7"
-    >
+    <a href={url} className="card-pro card-pro-hover group flex cursor-pointer flex-col p-7">
       <div className="flex items-center justify-between">
         <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-accent/30 bg-accent/10">
           <Icon className="h-5 w-5 text-accent" />
@@ -35,9 +32,7 @@ export function ProjectCard({
 
       <h3 className="mt-6 text-2xl font-bold tracking-tight">{name}</h3>
 
-      <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
-        {description}
-      </p>
+      <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{description}</p>
 
       <div className="mt-6 flex flex-wrap gap-2">
         {tech.map((technology) => (

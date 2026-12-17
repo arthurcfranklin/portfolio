@@ -6,11 +6,7 @@ export type StatId = "experience" | "projects" | "certifications";
 
 export type SkillGroupId = "infrastructure" | "monitoring" | "development";
 
-export type ProjectId =
-  | "forgedocs"
-  | "libraryflow"
-  | "atlas"
-  | "deskly";
+export type ProjectId = "forgedocs" | "libraryflow" | "atlas" | "deskly";
 
 export type ServiceId =
   | "technical-support"
