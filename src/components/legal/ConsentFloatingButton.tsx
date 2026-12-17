@@ -1,6 +1,6 @@
 import { Cookie } from "lucide-react";
 
-import { useConsent } from "@/context/ConsentContext";
+import { useConsent } from "@/hooks/useConsent";
 import { useLocale } from "@/hooks/useLocale";
 
 export function ConsentFloatingButton() {

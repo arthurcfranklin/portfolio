@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowUpRight, House, RotateCw, type LucideIcon } from "lucide-react";
+import { House, RotateCw, type LucideIcon } from "lucide-react";
 
 interface SystemPageAction {
   label: string;
@@ -194,10 +194,3 @@ export function SystemPage({
     </main>
   );
 }
-
-export const systemPageIcons = {
-  home: House,
-  back: ArrowLeft,
-  retry: RotateCw,
-  continue: ArrowUpRight,
-};

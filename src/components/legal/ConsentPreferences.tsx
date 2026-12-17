@@ -1,7 +1,7 @@
 import { BarChart3, Check, Lock, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { useConsent } from "@/context/ConsentContext";
+import { useConsent } from "@/hooks/useConsent";
 import { useLocale } from "@/hooks/useLocale";
 
 export function ConsentPreferences() {

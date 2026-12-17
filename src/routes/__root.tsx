@@ -12,7 +12,7 @@ import type { ReactNode } from "react";
 
 import { HashScrollRestorer } from "@/components/layout/HashScrollRestorer";
 import { PreferencesProvider } from "@/context/PreferencesProvider";
-import { ConsentProvider } from "@/context/ConsentContext";
+import { ConsentProvider } from "@/context/ConsentProvider";
 import { ConsentBanner } from "@/components/legal/ConsentBanner";
 import { ConsentPreferences } from "@/components/legal/ConsentPreferences";
 import { ConsentFloatingButton } from "@/components/legal/ConsentFloatingButton";

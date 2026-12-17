@@ -13,7 +13,7 @@ import {
   ScrollText,
 } from "lucide-react";
 
-import { useConsent } from "@/context/ConsentContext";
+import { useConsent } from "@/hooks/useConsent";
 import { navigation } from "@/data/navigation";
 import { useLocale } from "@/hooks/useLocale";
 
